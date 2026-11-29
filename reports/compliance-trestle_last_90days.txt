@@ -1,94 +1,92 @@
 PyPI Analytics: compliance-trestle
 Period: Last 90 days
-Data Date: 2026-11-22
-Generated: 2026-11-22 16:05:01 UTC
+Data Date: 2026-11-29
+Generated: 2026-11-29 16:50:36 UTC
 ================================================================================
 
-TOTAL DOWNLOADS: 229,479
-COUNTRIES REACHED: 77
-CI/CD INSTALLS: 59.0%
-UV ADOPTION: 47.2%
-MCP (uvx): 1,225
+TOTAL DOWNLOADS: 231,768
+COUNTRIES REACHED: 79
+CI/CD INSTALLS: 58.3%
+UV ADOPTION: 46.9%
+MCP (uvx): 1,313
 
-COUNTRIES (77 total):
-  US      184,881 ( 80.6%)
-  SG       23,092 ( 10.1%)
-  HK        2,801 (  1.2%)
-  DE        2,732 (  1.2%)
-  CA        2,193 (  1.0%)
-  GB        1,889 (  0.8%)
-  SE        1,747 (  0.8%)
-  CN        1,581 (  0.7%)
-  KR          958 (  0.4%)
-  MX          887 (  0.4%)
-  FR          621 (  0.3%)
-  IN          575 (  0.3%)
-  KW          562 (  0.2%)
-  FI          553 (  0.2%)
-  JP          396 (  0.2%)
-  RU          390 (  0.2%)
-  NL          385 (  0.2%)
-  AU          382 (  0.2%)
-  NZ          323 (  0.1%)
-  PK          300 (  0.1%)
+COUNTRIES (79 total):
+  US      185,288 ( 79.9%)
+  SG       23,199 ( 10.0%)
+  DE        2,766 (  1.2%)
+  GB        2,516 (  1.1%)
+  HK        2,514 (  1.1%)
+  CA        2,243 (  1.0%)
+  SE        1,752 (  0.8%)
+  CN        1,675 (  0.7%)
+  MX        1,134 (  0.5%)
+  BE        1,073 (  0.5%)
+  KR        1,064 (  0.5%)
+  IN          664 (  0.3%)
+  FR          636 (  0.3%)
+  FI          570 (  0.2%)
+  KW          563 (  0.2%)
+  AE          523 (  0.2%)
+  NL          411 (  0.2%)
+  AU          406 (  0.2%)
+  JP          404 (  0.2%)
+  PK          305 (  0.1%)
 
 OS/DISTRO:
-  Linux      Ubuntu                            116,337
-  Linux      Debian GNU/Linux                   68,228
-  Linux      Red Hat Enterprise Linux            4,106
-  Linux      Amazon Linux                        3,569
-  Linux      Alpine Linux                        3,396
-  Darwin     macOS                               1,193
-  Linux      openSUSE Tumbleweed                   768
-  Linux      Wolfi                                 521
-  Linux      Fedora Linux                          185
-  Linux      WizOS                                 176
-  Linux      Kali GNU/Linux                         41
+  Linux      Ubuntu                            118,402
+  Linux      Debian GNU/Linux                   67,875
+  Linux      Red Hat Enterprise Linux            4,332
+  Linux      Alpine Linux                        3,535
+  Linux      Amazon Linux                        3,502
+  Darwin     macOS                               1,239
+  Linux      openSUSE Tumbleweed                   794
+  Linux      Wolfi                                 517
+  Linux      WizOS                                 184
+  Linux      Fedora Linux                          181
+  Linux      Kali GNU/Linux                         42
   Linux      Microsoft Azure Linux                  40
   Linux      Rocky Linux                            19
   Linux      Omarchy                                 8
-  Linux      CachyOS Linux                           8
+  Linux      AlmaLinux                               8
 
 INSTALLERS:
-  uv                 108,419 ( 47.2%) - CI: 67,195, Non-CI: 41,224
-  pip                 91,592 ( 39.9%) - CI: 68,158, Non-CI: 23,434
-  poetry              10,549 (  4.6%) - CI: 0, Non-CI: 10,549
-  (unknown)            9,255 (  4.0%) - CI: 0, Non-CI: 9,255
-  bandersnatch         6,300 (  2.7%) - CI: 0, Non-CI: 6,300
-  Browser              2,167 (  0.9%) - CI: 0, Non-CI: 2,167
-  requests               985 (  0.4%) - CI: 0, Non-CI: 985
-  Nexus                  211 (  0.1%) - CI: 0, Non-CI: 211
-  devpi                    1 (  0.0%) - CI: 0, Non-CI: 1
+  uv                 108,676 ( 46.9%) - CI: 67,554, Non-CI: 41,122
+  pip                 93,443 ( 40.3%) - CI: 67,674, Non-CI: 25,769
+  (unknown)           10,728 (  4.6%) - CI: 0, Non-CI: 10,728
+  poetry              10,406 (  4.5%) - CI: 0, Non-CI: 10,406
+  bandersnatch         5,657 (  2.4%) - CI: 0, Non-CI: 5,657
+  Browser              2,246 (  1.0%) - CI: 0, Non-CI: 2,246
+  requests               399 (  0.2%) - CI: 0, Non-CI: 399
+  Nexus                  194 (  0.1%) - CI: 0, Non-CI: 194
+  devpi                   19 (  0.0%) - CI: 0, Non-CI: 19
 
 UV SUBCOMMANDS:
-  sync                     57,861
-  tool install             25,272
-  run                      16,712
-  pip install               6,687
-  uvx                       1,225
-  (none)                      519
-  add                         115
-  tool run                      8
+  sync                     58,647
+  tool install             26,269
+  run                      16,406
+  pip install               5,320
+  uvx                       1,313
+  (none)                      622
+  add                          78
+  tool run                     10
   pip sync                      7
-  lock                          6
-  pip compile                   3
   tool upgrade                  3
   check                         1
 
 PYTHON VERSIONS:
-  3.11           68,591 ( 29.9%)
-  3.12           53,482 ( 23.3%)
-  3.14           44,123 ( 19.2%)
-  3.13           24,656 ( 10.7%)
-  3.10            4,968 (  2.2%)
-  3.15            2,986 (  1.3%)
-  3.9               701 (  0.3%)
-  3.8               415 (  0.2%)
-  3.7               346 (  0.2%)
-  2.7                45 (  0.0%)
+  3.11           68,955 ( 29.8%)
+  3.12           55,139 ( 23.8%)
+  3.14           44,612 ( 19.2%)
+  3.13           24,492 ( 10.6%)
+  3.15            4,333 (  1.9%)
+  3.10            3,426 (  1.5%)
+  3.9               657 (  0.3%)
+  3.7               496 (  0.2%)
+  3.8               416 (  0.2%)
+  2.7                46 (  0.0%)
 
 VERIFICATION:
-  Total from installers: 229,479
-  Total downloads:       229,479
+  Total from installers: 231,768
+  Total downloads:       231,768
   Coverage:              100.00%
   ✓ 100% coverage achieved

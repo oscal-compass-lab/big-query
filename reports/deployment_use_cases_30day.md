@@ -34,14 +34,14 @@ Categories are inferred from OS, distribution, and CI/CD indicators:
 
 ## Current Distribution
 
-- **CI Compliance (Other CI)**: 48,507 downloads (59.2%)
-- **Other**: 30,524 downloads (37.3%)
-- **Gov/DoD Compliance (RHEL)**: 1,633 downloads (2.0%)
-- **C2P Pipeline (Alpine+CI)**: 944 downloads (1.2%)
-- **Development (macOS)**: 207 downloads (0.3%)
-- **SDK Usage (Windows)**: 91 downloads (0.1%)
+- **CI Compliance (Other CI)**: 43,681 downloads (55.1%)
+- **Other**: 32,648 downloads (41.2%)
+- **Gov/DoD Compliance (RHEL)**: 1,753 downloads (2.2%)
+- **C2P Pipeline (Alpine+CI)**: 891 downloads (1.1%)
+- **Development (macOS)**: 217 downloads (0.3%)
+- **SDK Usage (Windows)**: 100 downloads (0.1%)
 
-**Total**: 81,906 downloads
+**Total**: 79,290 downloads
 
 ## Interpretation
 
